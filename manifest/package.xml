@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
-        <members>Shipment_Details</members>
+        <members>Get_Shipment_Details</members>
         <members>Get_Shipment_Details_Based_on_Tracking_Number</members>
         <name>Flow</name>
     </types>
     <types>
         <members>Get_Shipment_Details</members>
         <members>Get_Shipment_Details_Based_on_Tracking_Number</members>
-        <name>FlowDefinition</name>
+        <members>Get_Shipping_Rates</members>
+        <name>GenAiFunction</name>
     </types>
     <types>
-        <members>Get_Shipment_Details</members>
-        <members>Get_Shipment_Details_Based_on_Tracking_Number</members>
-        <name>GenAiFunction</name>
+        <members>Shipping_Quotes</members>
+        <name>GenAiPlugin</name>
     </types>
     <version>67.0</version>
 </Package>

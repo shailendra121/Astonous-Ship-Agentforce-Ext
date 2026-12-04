@@ -10,7 +10,7 @@
     },
     "recordId" : {
       "title" : "Salesforce Record ID",
-      "description" : "Salesforce Record ID of the record from which you want to create a shipping label. The system will automatically populate the Shipping Wizard based on the mapping configured in Custom Metadata.",
+      "description" : "Salesforce Record ID of the record from which you want to get shipping Quotes. The system will automatically extract Shipping Quotes for the record.",
       "lightning:type" : "lightning__textType",
       "lightning:isPII" : false,
       "copilotAction:isUserInput" : false

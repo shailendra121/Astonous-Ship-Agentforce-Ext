@@ -13,7 +13,7 @@
       "versionDescription": ""
     }
   ],
-  "name": "Asotnous Ship Agentforce EXT",
+  "name": "Astonous Ship Agentforce EXT",
   "namespace": "asagent",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "67.0",

@@ -1,9 +1,6 @@
 .sf/config.json
-.sfdx
-.DS_Store
 .sfdx/
-.sfdx/tools/254/apex.db
-.sfdx
+.DS_Store
 .DS_Store
 .project
 .salesforce
@@ -11,5 +8,3 @@
 .idea
 .history
 .sf/
-.sfdx/
-.sfdx/tools/254/apex.db

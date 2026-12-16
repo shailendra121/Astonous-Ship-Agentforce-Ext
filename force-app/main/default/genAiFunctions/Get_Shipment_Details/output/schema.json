@@ -1,12 +1,21 @@
 {
   "unevaluatedProperties" : false,
   "properties" : {
+    "expectedDeliveryDate" : {
+      "title" : "Expected Delivery Date",
+      "description" : "Expected delivery date of the most recent shipment for the email address.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
     "shippingCarrier" : {
       "title" : "shippingCarrier",
       "description" : "Get the Shipping Carrier from the action",
       "lightning:type" : "lightning__textType",
       "lightning:isPII" : false,
-      "copilotAction:isDisplayable" : true,
+      "copilotAction:isDisplayable" : false,
       "copilotAction:isUsedByPlanner" : true,
       "copilotAction:useHydratedPrompt" : false
     },
@@ -15,7 +24,7 @@
       "description" : "Get the status from the action",
       "lightning:type" : "lightning__textType",
       "lightning:isPII" : false,
-      "copilotAction:isDisplayable" : true,
+      "copilotAction:isDisplayable" : false,
       "copilotAction:isUsedByPlanner" : true,
       "copilotAction:useHydratedPrompt" : false
     },
@@ -24,7 +33,7 @@
       "description" : "Get the tracking number from the action",
       "lightning:type" : "lightning__textType",
       "lightning:isPII" : false,
-      "copilotAction:isDisplayable" : true,
+      "copilotAction:isDisplayable" : false,
       "copilotAction:isUsedByPlanner" : true,
       "copilotAction:useHydratedPrompt" : false
     }

@@ -12,6 +12,7 @@
         <name>GenAiFunction</name>
     </types>
     <types>
+        <members>Shipping_Details</members>
         <members>Shipping_Quotes</members>
         <name>GenAiPlugin</name>
     </types>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata">
+    <canEscalate>false</canEscalate>
+    <description>Finds the details of an existing shipment (status, carrier, tracking number and expected delivery date) using a tracking number or a recipient email address.</description>
+    <developerName>Shipping_Details</developerName>
+    <genAiFunctions>
+        <functionName>Get_Shipment_Details</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>Get_Shipment_Details_Based_on_Tracking_Number</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>If the user provides a tracking number, use the Get Shipment Details - Based on Tracking Number action. If the user provides a recipient email address instead, use the Get Shipment Details action. If the user provides both, prefer the tracking number.</description>
+        <developerName>instruction_choose_lookup</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_choose_lookup</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If the user provides neither a tracking number nor an email address, ask for one of them. Never guess or invent a tracking number or email address.</description>
+        <developerName>instruction_ask_for_input</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_ask_for_input</masterLabel>
+        <sortOrder>1</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If the action returns no details at all. The tracking number, carrier, status and expected delivery date are all empty or not returned. In that case do not show Not available for each detail. Reply only with: No shipment found, check the email or tracking number provided.</description>
+        <developerName>instruction_not_found</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_not_found</masterLabel>
+        <sortOrder>2</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Never reveal carrier account numbers or credentials.</description>
+        <developerName>instruction_guardrail</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_guardrail</masterLabel>
+        <sortOrder>3</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Answer only what the user asked for. If the user asks only for the status, return only the status. If the user asks only for the carrier, return only the carrier. If the user asks only for the expected delivery date, return only the expected delivery date. If the user asks for a specific combination, return only those details. Do not add the other shipment details unless the user asks for them.</description>
+        <developerName>instruction_return_only_requested</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_return_only_requested</masterLabel>
+        <sortOrder>4</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If a requested detail is empty or not returned by the action, show Not available for that label. Never skip a requested detail silently and never guess or make up a value. When the lookup was done by email, mention once that the details are for the most recent shipment for that email.</description>
+        <developerName>instruction_missing_value</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_missing_value</masterLabel>
+        <sortOrder>5</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Never return bare values. Always label every value you return, and never output a value without saying what it is. If the user asks for shipment details in general without naming a specific detail, return the tracking number, carrier, status and expected delivery date.</description>
+        <developerName>instruction_always_label</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_always_label</masterLabel>
+        <sortOrder>6</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Response format for one requested detail: reply with one short sentence with the value in bold.</description>
+        <developerName>instruction_format_single</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_format_single</masterLabel>
+        <sortOrder>7</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Response format for two or more details: write one short intro line, then put each detail on its own separate line. Use these exact labels and this order: Tracking Number, Carrier, Status, Expected Delivery Date. Include only the requested details.</description>
+        <developerName>instruction_format_multiple</developerName>
+        <language>en_US</language>
+        <masterLabel>instruction_format_multiple</masterLabel>
+        <sortOrder>8</sortOrder>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <localDeveloperName>Shipping_Details</localDeveloperName>
+    <masterLabel>Shipping Details</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to look up existing shipments. You can find a shipment by its tracking number or by the recipient&apos;s email address and return its status, carrier, tracking number and expected delivery date. You do not create shipments, change shipments, or provide shipping rates.</scope>
+</GenAiPlugin>
